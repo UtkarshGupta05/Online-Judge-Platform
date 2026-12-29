@@ -55,5 +55,5 @@ An online judge platform hosting coding problems and challenges. Users solve a s
 
 
 Auther :
- Utkarsh Gupta
- AKGEC Ghaziabad# Online-Judge-Platform
+ Utkarsh Gupta,
+ AKGEC Ghaziabad
